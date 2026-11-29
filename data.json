@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-11-28 13:28",
+  "opdateret": "2026-11-29 13:42",
   "vindue": [
-    "2026-11-28",
-    "2027-03-28"
+    "2026-11-29",
+    "2027-03-29"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,80 +13,26 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 80,
-      "hentet": "2026-11-28"
+      "count": 77,
+      "hentet": "2026-11-29"
     },
     "v": {
       "ok": true,
       "count": 24,
-      "hentet": "2026-11-28"
+      "hentet": "2026-11-29"
     },
     "m": {
       "ok": true,
-      "count": 33,
-      "hentet": "2026-11-28"
+      "count": 32,
+      "hentet": "2026-11-29"
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-11-28"
+      "hentet": "2026-11-29"
     }
   },
   "events": [
-    {
-      "date": "2026-11-28",
-      "artist": "Bifald",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/bifald-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/fc524a2b62ce066e7ef1c49a452d7fab9ee23067-2075x2149.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-11-28",
-      "artist": "Klavermatiné",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/klavermatine-10",
-      "image": "https://www.datocms-assets.com/98810/1723559543-rama_festkoncert_3725_vav.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-11-28",
-      "artist": "RAMA Classics: Orchestra in Parts",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/rama-classics-orchestra-in-parts-messing-og-slagtoejskoncert",
-      "image": "https://www.datocms-assets.com/98810/1724670017-dsc_0055_vav.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-11-28",
-      "artist": "Strychnos × Sepulchral Curse",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/strychnos-sepulchral-curse-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/db55907ee329df427d67821b231e1714e21d5a11-1748x1748.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-11-28",
-      "artist": "URO",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/uro-2026-2",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/b2f65bd4f24982604fe095b58202a2ec5a92d58e-5460x6873.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-11-28",
-      "artist": "Violinaften",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/violinaften-10",
-      "image": "https://www.datocms-assets.com/98810/1745989234-violin-klassisk.jpg?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2026-11-29",
       "artist": "Classical Mornings",
@@ -475,6 +421,15 @@
     },
     {
       "date": "2026-12-11",
+      "artist": "Mike Andersen",
+      "venue": "m",
+      "status": "Få tilbage",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/mike-andersen",
+      "image": "https://www.datocms-assets.com/98810/1748605839-feature_28262.png?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-11",
       "artist": "Solistkoncert",
       "venue": "m",
       "status": "",
@@ -508,6 +463,15 @@
       "note": "",
       "url": "https://train.dk/kalender/hymns-from-nineveh-2026",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/c8cad47102b1cc0a3075fdf77170475aac947903-2618x3920.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2026-12-12",
+      "artist": "Julekoncert med Maestra, Sora og Aarhus Pigekor",
+      "venue": "m",
+      "status": "Venteliste",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/julekoncert-med-maestra-sora-og-aarhus-pigekor",
+      "image": "https://www.datocms-assets.com/98810/1765873256-feature_20648.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-12",

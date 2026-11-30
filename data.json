@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-11-29 13:42",
+  "opdateret": "2026-11-30 16:00",
   "vindue": [
-    "2026-11-29",
-    "2027-03-29"
+    "2026-11-30",
+    "2027-03-30"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -14,52 +14,25 @@
     "t": {
       "ok": true,
       "count": 77,
-      "hentet": "2026-11-29"
+      "hentet": "2026-11-30"
     },
     "v": {
       "ok": true,
       "count": 24,
-      "hentet": "2026-11-29"
+      "hentet": "2026-11-30"
     },
     "m": {
       "ok": true,
-      "count": 32,
-      "hentet": "2026-11-29"
+      "count": 30,
+      "hentet": "2026-11-30"
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-11-29"
+      "hentet": "2026-11-30"
     }
   },
   "events": [
-    {
-      "date": "2026-11-29",
-      "artist": "Classical Mornings",
-      "venue": "m",
-      "status": "Venteliste",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/classical-mornings",
-      "image": "https://www.datocms-assets.com/98810/1741622499-feature_26119.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-11-29",
-      "artist": "RAMA Classics: Orchestra in Parts",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/rama-classics-orchestra-in-parts-strygerkoncert",
-      "image": "https://www.datocms-assets.com/98810/1756976443-160402_rama_aarhus_dsc8967.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-11-29",
-      "artist": "Unge spiller klassisk",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/unge-spiller-klassisk",
-      "image": "https://www.datocms-assets.com/98810/1781010041-unge_spiller_klassisk_2021.jpg?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2026-11-30",
       "artist": "Nordiske naboer",
@@ -199,10 +172,10 @@
       "date": "2026-12-04",
       "artist": "Sjostakovitj 11",
       "venue": "m",
-      "status": "",
+      "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/sjostakovitj-11",
-      "image": "https://www.datocms-assets.com/98810/1774306897-feature_32631.jpg?auto=format&fit=max&w=1200"
+      "image": "https://www.datocms-assets.com/98810/1796028657-feature_32631.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-04",
@@ -235,7 +208,7 @@
       "date": "2026-12-05",
       "artist": "Syl",
       "venue": "t",
-      "status": "",
+      "status": "Udsolgt",
       "note": "",
       "url": "https://train.dk/kalender/syl-2026",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/bf0c405a6b8f80ea389c125e9188f1951fe2bb95-3193x3182.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
@@ -269,7 +242,7 @@
     },
     {
       "date": "2026-12-07",
-      "artist": "Q Marsden",
+      "artist": "Q Marsden - Aflyst",
       "venue": "t",
       "status": "",
       "note": "",
@@ -490,6 +463,15 @@
       "note": "",
       "url": "https://train.dk/kalender/niah-steiner-ankah-2026",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/af2be8daf8375ca5ed944b3c43b75cb893ac58b6-1600x1600.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2026-12-12",
+      "artist": "Platt-Form",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/platt-form",
+      "image": "https://www.datocms-assets.com/98810/1779433214-feature_34149.png?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-12",

@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-01 22:59",
+  "opdateret": "2026-12-03 04:08",
   "vindue": [
-    "2026-12-01",
-    "2027-03-31"
+    "2026-12-03",
+    "2027-04-02"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,71 +13,26 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 77,
-      "hentet": "2026-12-01"
+      "count": 80,
+      "hentet": "2026-12-03"
     },
     "v": {
       "ok": true,
       "count": 24,
-      "hentet": "2026-12-01"
+      "hentet": "2026-12-03"
     },
     "m": {
       "ok": true,
-      "count": 31,
-      "hentet": "2026-12-01"
+      "count": 29,
+      "hentet": "2026-12-03"
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-12-01"
+      "hentet": "2026-12-03"
     }
   },
   "events": [
-    {
-      "date": "2026-12-01",
-      "artist": "Aflyst: Basunaften",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/basunaften-3",
-      "image": "https://www.datocms-assets.com/98810/1724828492-190330_rama_dsc4633_header.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-01",
-      "artist": "Julekoncert med Aarhus Jazz Orchestra",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/julekoncert-med-aarhus-jazz-orchestra",
-      "image": "https://www.datocms-assets.com/98810/1781249445-feature_34163.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-01",
-      "artist": "Rytmiske Semesterkoncerter Aarhus",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/rytmiske-semesterkoncerter-aarhus",
-      "image": "https://www.datocms-assets.com/98810/1788505233-rama_aarhus_header_band-scaled.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-02",
-      "artist": "Fløjteaften: Fløjte og klaver",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/floejteaften-floejte-og-klaver-2",
-      "image": "https://www.datocms-assets.com/98810/1786359661-floejter_kirke2026_mh-4.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-02",
-      "artist": "Rytmiske Semesterkoncerter Aarhus",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/rytmiske-semesterkoncerter-aarhus-2",
-      "image": "https://www.datocms-assets.com/98810/1788505233-rama_aarhus_header_band-scaled-2.jpg?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2026-12-03",
       "artist": "Chris Burton",
@@ -224,6 +179,15 @@
     },
     {
       "date": "2026-12-07",
+      "artist": "Multikanalskoncert",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/multikanalskoncert",
+      "image": "https://www.datocms-assets.com/98810/1796209235-klubscenen-mh-ny.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-07",
       "artist": "Q Marsden - Aflyst",
       "venue": "t",
       "status": "",
@@ -278,12 +242,12 @@
     },
     {
       "date": "2026-12-09",
-      "artist": "Bigbandkoncert",
+      "artist": "Julekoncert med RAMA Big Band",
       "venue": "m",
       "status": "",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/bigbandkoncert-6",
-      "image": "https://www.datocms-assets.com/98810/1750935632-23-mg_5956_header.jpg?auto=format&fit=max&w=1200"
+      "image": "https://www.datocms-assets.com/98810/1796216436-2026-rama-aarhus_004_3000px_mh-ny.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-09",
@@ -390,7 +354,7 @@
       "status": "",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/solistkoncert-rebecca-vats-jonsson-guitar-3",
-      "image": "https://www.datocms-assets.com/98810/1764766833-rebecca_vats_jonsson_mh.jpg?auto=format&fit=max&w=1200"
+      "image": "https://www.datocms-assets.com/98810/1796209235-dsc7086-kopi_mh-ny.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-12",
@@ -499,6 +463,24 @@
       "note": "Tjek type: ser ud til at være en forestilling",
       "url": "https://train.dk/kalender/trolds-magiske-juleturne-2026",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/b1a04bc8fe7c674f14a24ed41e062f0183118c88-1600x1612.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2026-12-14",
+      "artist": "Going Out",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/going-out-expo",
+      "image": "https://www.datocms-assets.com/98810/1795683635-expo-going-out-poster-final-v2-mh.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-14",
+      "artist": "Sissel Kyrkjebø",
+      "venue": "m",
+      "status": "Få tilbage",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/sissel-kyrkjebo",
+      "image": "https://www.datocms-assets.com/98810/1774456221-feature_26511.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-17",
@@ -1284,6 +1266,33 @@
       "note": "",
       "url": "https://train.dk/kalender/barcode-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/3ef9e29b3a34704024f09c2f5bbe9bd90df6c636-3000x3090.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-01",
+      "artist": "Brimheim",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/brimheim-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/5963436f29d52f6198b5e258546226bd0528a9a0-1600x1878.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-02",
+      "artist": "Defecto × Manticora",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/defecto-manticora-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/0490e580834a855a82ec1e8e69a35900f52ecf67-1854x1575.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-02",
+      "artist": "Noah Carter",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/noah-carter-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/a519aec189adacf9cb33be912a57642269e60ef7-3200x4000.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     }
   ]
 }

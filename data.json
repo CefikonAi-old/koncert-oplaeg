@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-03 04:08",
+  "opdateret": "2026-12-04 05:30",
   "vindue": [
-    "2026-12-03",
-    "2027-04-02"
+    "2026-12-04",
+    "2027-04-03"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,53 +13,26 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 80,
-      "hentet": "2026-12-03"
+      "count": 82,
+      "hentet": "2026-12-04"
     },
     "v": {
       "ok": true,
       "count": 24,
-      "hentet": "2026-12-03"
+      "hentet": "2026-12-04"
     },
     "m": {
       "ok": true,
-      "count": 29,
-      "hentet": "2026-12-03"
+      "count": 30,
+      "hentet": "2026-12-04"
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-12-03"
+      "hentet": "2026-12-04"
     }
   },
   "events": [
-    {
-      "date": "2026-12-03",
-      "artist": "Chris Burton",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/chris-burton-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/590c01b47de397b17a2e98eb506b93cd9c963cff-1869x2347.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-03",
-      "artist": "Danish Youth Jazz Orchestra: Nordic Impressions",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/danish-youth-jazz-orchestra-nordic-impressions",
-      "image": "https://www.datocms-assets.com/98810/1791291640-1_danish-youth-jazz-orchestra-mathias-bak-larsen-13_mh.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-03",
-      "artist": "Pauline",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/pauline",
-      "image": "https://www.datocms-assets.com/98810/1776938434-feature_33773.jpg?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2026-12-04",
       "artist": "GUZO",
@@ -483,6 +456,33 @@
       "image": "https://www.datocms-assets.com/98810/1774456221-feature_26511.jpg?auto=format&fit=max&w=1200"
     },
     {
+      "date": "2026-12-15",
+      "artist": "Solistkoncert",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/solistkoncert-madeleine-fatland-nilsen-klarinet-2",
+      "image": "https://www.datocms-assets.com/98810/1731315620-klarinet.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-15",
+      "artist": "Trine Therkelsen",
+      "venue": "m",
+      "status": "Venteliste",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/trine-therkelsen",
+      "image": "https://www.datocms-assets.com/98810/1772786430-feature_32800.png?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-16",
+      "artist": "Morgensang i Musikhuset",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/morgensang-i-musikhuset",
+      "image": "https://www.datocms-assets.com/98810/1718456220-margrethe-debel-morgensang-1920-x-1980.png?auto=format&fit=max&w=1200"
+    },
+    {
       "date": "2026-12-17",
       "artist": "Electric Guitars",
       "venue": "t",
@@ -756,8 +756,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/david-ramirez-2027",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/3974c05a114ec2d09a77b25ee2092d846dc54ef9-5175x4224.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/david-ramirez-2027"
     },
     {
       "date": "2027-02-04",
@@ -916,8 +915,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/eee-gee-2027-2",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/fcf294818ad15c9f12c4a83c8bc7d5ef0db42df6-4480x5678.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/eee-gee-2027-2"
     },
     {
       "date": "2027-02-13",
@@ -1188,6 +1186,15 @@
     },
     {
       "date": "2027-03-11",
+      "artist": "Hexis",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/hexis-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/3510357314333d4b6433c82c0a3a7fb3c30240fc-4000x2667.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-03-11",
       "artist": "Knægt",
       "venue": "t",
       "status": "",
@@ -1293,6 +1300,24 @@
       "note": "",
       "url": "https://train.dk/kalender/noah-carter-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/a519aec189adacf9cb33be912a57642269e60ef7-3200x4000.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-03",
+      "artist": "144Hz",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/144hz-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/8614ac3a01f35dfd354478895ce68d43ae0320b7-4000x2652.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-03",
+      "artist": "Karl Pava",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/karl-pava-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/8b7f3429e50f7833d076df02e11e78032919ef92-4000x2666.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     }
   ]
 }

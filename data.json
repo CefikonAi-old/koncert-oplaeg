@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-04 05:30",
+  "opdateret": "2026-12-05 13:39",
   "vindue": [
-    "2026-12-04",
-    "2027-04-03"
+    "2026-12-05",
+    "2027-04-04"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,98 +13,26 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 82,
-      "hentet": "2026-12-04"
+      "count": 80,
+      "hentet": "2026-12-05"
     },
     "v": {
       "ok": true,
-      "count": 24,
-      "hentet": "2026-12-04"
+      "count": 23,
+      "hentet": "2026-12-05"
     },
     "m": {
       "ok": true,
-      "count": 30,
-      "hentet": "2026-12-04"
+      "count": 31,
+      "hentet": "2026-12-05"
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-12-04"
+      "hentet": "2026-12-05"
     }
   },
   "events": [
-    {
-      "date": "2026-12-04",
-      "artist": "GUZO",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/guzo-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/fc67055e083bac16946201d1369f82e11eb7e10e-4922x4363.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Jo Harrop",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/jo-harrop",
-      "image": "https://www.datocms-assets.com/98810/1770287436-feature_31142.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "OG DU LYSER",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/og-du-lyser-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/01ed16ba2b24e85d9d927cd1f3f2521ff5e2a711-3501x3577.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "PAY",
-      "venue": "v",
-      "status": "",
-      "note": "",
-      "url": "https://voxhall.dk/koncerter/pay2/",
-      "image": "https://voxhall.dk/wp-content/uploads/2026/05/PAY-2.jpg"
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Roya",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/roya-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/1e922343eeb6f77e083823ee8e9d5771c74efaab-1648x1702.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Sjostakovitj 11",
-      "venue": "m",
-      "status": "Få tilbage",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/sjostakovitj-11",
-      "image": "https://www.datocms-assets.com/98810/1796028657-feature_32631.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Solistkoncert",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/solistkoncert-mira-siegel-komposition",
-      "image": "https://www.datocms-assets.com/98810/1793278839-mira_siegel_mh.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Violinaften",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/violinaften-11",
-      "image": "https://www.datocms-assets.com/98810/1755579614-dsc_0926.jpg?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2026-12-05",
       "artist": "Dylan LeBlanc",
@@ -475,12 +403,30 @@
     },
     {
       "date": "2026-12-16",
+      "artist": "Demensvenlig koncert",
+      "venue": "m",
+      "status": "Få tilbage",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/demensvenlig-koncert",
+      "image": "https://www.datocms-assets.com/98810/1758724075-feature_23796.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-16",
       "artist": "Morgensang i Musikhuset",
       "venue": "m",
       "status": "",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/morgensang-i-musikhuset",
       "image": "https://www.datocms-assets.com/98810/1718456220-margrethe-debel-morgensang-1920-x-1980.png?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-16",
+      "artist": "Solistkoncert",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/solistkoncert-eos-string-quartet",
+      "image": "https://www.datocms-assets.com/98810/1796115635-sepfestival26_eos_foto-toke-bjoerneboe-4-mh-scaled.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-17",
@@ -493,12 +439,39 @@
     },
     {
       "date": "2026-12-17",
+      "artist": "Julie Berthelsen",
+      "venue": "m",
+      "status": "Venteliste",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/julie-berthelsen",
+      "image": "https://www.datocms-assets.com/98810/1710429810-feature_18272.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-17",
       "artist": "Self Deception & Ankor + Support Lauren Babic",
       "venue": "v",
       "status": "",
       "note": "",
       "url": "https://voxhall.dk/koncerter/self-deception-ankor-support-lauren-babic/",
       "image": "https://voxhall.dk/wp-content/uploads/2026/05/Self-Deception-2.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "artist": "Caroline Castell & Lise Baastrup",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/caroline-castell-lise-baastrup",
+      "image": "https://www.datocms-assets.com/98810/1778486418-feature_33979.png?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-18",
+      "artist": "Debutkoncert",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/debutkoncert-frederik-sass-meyer-elektronisk-komposition",
+      "image": "https://www.datocms-assets.com/98810/1762340427-1z0b0971-header-scaled.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-18",
@@ -756,7 +729,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/david-ramirez-2027"
+      "url": "https://train.dk/kalender/david-ramirez-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/3974c05a114ec2d09a77b25ee2092d846dc54ef9-5175x4224.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-02-04",
@@ -915,7 +889,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/eee-gee-2027-2"
+      "url": "https://train.dk/kalender/eee-gee-2027-2",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/fcf294818ad15c9f12c4a83c8bc7d5ef0db42df6-4480x5678.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-02-13",
@@ -1264,6 +1239,15 @@
       "note": "",
       "url": "https://train.dk/kalender/jonathan-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/c01218ace64711c1e508ec26126418aa299fb245-1600x1671.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-03-26",
+      "artist": "Situationsfornærmelse",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/situationsfornaermelse-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/8a51811a0fcc0e85957988f63faff09a86fbb62c-4000x2667.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-03-27",

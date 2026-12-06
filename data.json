@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-05 13:39",
+  "opdateret": "2026-12-06 13:51",
   "vindue": [
-    "2026-12-05",
-    "2027-04-04"
+    "2026-12-06",
+    "2027-04-05"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,53 +13,26 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 80,
-      "hentet": "2026-12-05"
+      "count": 79,
+      "hentet": "2026-12-06"
     },
     "v": {
       "ok": true,
-      "count": 23,
-      "hentet": "2026-12-05"
+      "count": 21,
+      "hentet": "2026-12-06"
     },
     "m": {
       "ok": true,
-      "count": 31,
-      "hentet": "2026-12-05"
+      "count": 32,
+      "hentet": "2026-12-06"
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-12-05"
+      "hentet": "2026-12-06"
     }
   },
   "events": [
-    {
-      "date": "2026-12-05",
-      "artist": "Dylan LeBlanc",
-      "venue": "v",
-      "status": "",
-      "note": "",
-      "url": "https://voxhall.dk/koncerter/dylan-leblanc/",
-      "image": "https://voxhall.dk/wp-content/uploads/2026/09/Dylan-LeBlanc-2.jpg"
-    },
-    {
-      "date": "2026-12-05",
-      "artist": "Syl",
-      "venue": "t",
-      "status": "Udsolgt",
-      "note": "",
-      "url": "https://train.dk/kalender/syl-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/bf0c405a6b8f80ea389c125e9188f1951fe2bb95-3193x3182.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-05",
-      "artist": "Vulvatorious & Slyngel",
-      "venue": "v",
-      "status": "",
-      "note": "",
-      "url": "https://voxhall.dk/koncerter/vulvatorious-slyngel/",
-      "image": "https://voxhall.dk/wp-content/uploads/2026/10/Vulvatorius-2.jpg"
-    },
     {
       "date": "2026-12-06",
       "artist": "Brantelid/Hadland Duo",
@@ -493,6 +466,15 @@
     },
     {
       "date": "2026-12-19",
+      "artist": "Dreamers' Circus",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/dreamers-circus",
+      "image": "https://www.datocms-assets.com/98810/1777368660-feature_33856.png?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-19",
       "artist": "TooManyLeftHands",
       "venue": "t",
       "status": "",
@@ -560,8 +542,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/davidbowie80-2027-2",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/d50eaa4639f73163586bb6a187b21c3102ca9c73-1684x2381.png?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/davidbowie80-2027-2"
     },
     {
       "date": "2027-01-15",

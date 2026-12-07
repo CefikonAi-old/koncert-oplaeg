@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-06 13:51",
+  "opdateret": "2026-12-07 16:01",
   "vindue": [
-    "2026-12-06",
-    "2027-04-05"
+    "2026-12-07",
+    "2027-04-06"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -14,43 +14,25 @@
     "t": {
       "ok": true,
       "count": 79,
-      "hentet": "2026-12-06"
+      "hentet": "2026-12-07"
     },
     "v": {
       "ok": true,
       "count": 21,
-      "hentet": "2026-12-06"
+      "hentet": "2026-12-07"
     },
     "m": {
       "ok": true,
       "count": 32,
-      "hentet": "2026-12-06"
+      "hentet": "2026-12-07"
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-12-06"
+      "hentet": "2026-12-07"
     }
   },
   "events": [
-    {
-      "date": "2026-12-06",
-      "artist": "Brantelid/Hadland Duo",
-      "venue": "m",
-      "status": "Få tilbage",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/brantelid-hadland-duo",
-      "image": "https://www.datocms-assets.com/98810/1782201694-feature_34217.png?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-06",
-      "artist": "Kammerkoncert",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/kammerkoncert-3",
-      "image": "https://www.datocms-assets.com/98810/1787576477-dsf5399-dimission_24-vav.jpg?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2026-12-07",
       "artist": "Multikanalskoncert",
@@ -174,7 +156,7 @@
       "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/handels-messias",
-      "image": "https://www.datocms-assets.com/98810/1796126759-feature_32498.jpg?auto=format&fit=max&w=1200"
+      "image": "https://www.datocms-assets.com/98810/1796641860-feature_32498.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-10",
@@ -201,7 +183,7 @@
       "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/handels-messias",
-      "image": "https://www.datocms-assets.com/98810/1796126759-feature_32498.jpg?auto=format&fit=max&w=1200"
+      "image": "https://www.datocms-assets.com/98810/1796641860-feature_32498.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-11",
@@ -216,7 +198,7 @@
       "date": "2026-12-11",
       "artist": "Mike Andersen",
       "venue": "m",
-      "status": "Få tilbage",
+      "status": "Udsolgt",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/mike-andersen",
       "image": "https://www.datocms-assets.com/98810/1748605839-feature_28262.png?auto=format&fit=max&w=1200"
@@ -318,7 +300,7 @@
       "status": "",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/klavermatine-13",
-      "image": "https://www.datocms-assets.com/98810/1723559517-rama_dsc3231_mh_ny.jpg?auto=format&fit=max&w=1200"
+      "image": "https://www.datocms-assets.com/98810/1773910857-gradus-foto-nabe-og-dalgaard-i-lille-sal-mh_ny.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-13",
@@ -468,7 +450,7 @@
       "date": "2026-12-19",
       "artist": "Dreamers' Circus",
       "venue": "m",
-      "status": "",
+      "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/dreamers-circus",
       "image": "https://www.datocms-assets.com/98810/1777368660-feature_33856.png?auto=format&fit=max&w=1200"
@@ -481,6 +463,24 @@
       "note": "",
       "url": "https://train.dk/kalender/toomanylefthands-2026",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/449d9f223b639c319a9f7839df9e2d6d9524b075-3607x3501.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2026-12-20",
+      "artist": "Gradus Julekoncert",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/klavermatine-11",
+      "image": "https://www.datocms-assets.com/98810/1773910857-gradus-foto-nabe-og-dalgaard-i-lille-sal-mh_ny.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-20",
+      "artist": "Luftens Helte",
+      "venue": "m",
+      "status": "Venteliste",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/luftens-helte",
+      "image": "https://www.datocms-assets.com/98810/1766135156-feature_30429.png?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-28",
@@ -542,7 +542,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/davidbowie80-2027-2"
+      "url": "https://train.dk/kalender/davidbowie80-2027-2",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/d50eaa4639f73163586bb6a187b21c3102ca9c73-1684x2381.png?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-01-15",
@@ -817,8 +818,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/warhaus-2027",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/b74009c89f5fb62e27bdac99dd2c6603d061c757-2000x2392.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/warhaus-2027"
     },
     {
       "date": "2027-02-11",
@@ -994,8 +994,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/sebastian-wolff-2027",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/823fa64ec33ecc4d085f1b1b6f9416a917a9c58b-3612x3456.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/sebastian-wolff-2027"
     },
     {
       "date": "2027-02-25",

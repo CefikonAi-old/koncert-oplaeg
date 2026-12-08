@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-07 16:01",
+  "opdateret": "2026-12-08 15:50",
   "vindue": [
-    "2026-12-07",
-    "2027-04-06"
+    "2026-12-08",
+    "2027-04-07"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -14,61 +14,25 @@
     "t": {
       "ok": true,
       "count": 79,
-      "hentet": "2026-12-07"
+      "hentet": "2026-12-08"
     },
     "v": {
       "ok": true,
       "count": 21,
-      "hentet": "2026-12-07"
+      "hentet": "2026-12-08"
     },
     "m": {
       "ok": true,
-      "count": 32,
-      "hentet": "2026-12-07"
+      "count": 30,
+      "hentet": "2026-12-08"
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-12-07"
+      "hentet": "2026-12-08"
     }
   },
   "events": [
-    {
-      "date": "2026-12-07",
-      "artist": "Multikanalskoncert",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/multikanalskoncert",
-      "image": "https://www.datocms-assets.com/98810/1796209235-klubscenen-mh-ny.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-07",
-      "artist": "Q Marsden - Aflyst",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/q-marsden-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/f3f7c6d0dcd21d840dcf85d0c7e2a580e4ad882c-3527x4000.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-07",
-      "artist": "Solistkoncert",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/solistkoncert-katrin-birna-sigurdardottir-cello",
-      "image": "https://www.datocms-assets.com/98810/1793682035-katrine_birna_sigurdardottir_daniel-sledzinski_mh.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-07",
-      "artist": "Syng! Syng! Syng!",
-      "venue": "m",
-      "status": "Venteliste",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/syng-syng-syng",
-      "image": "https://www.datocms-assets.com/98810/1751895628-feature_15832.jpg?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2026-12-08",
       "artist": "Panzerfaust",
@@ -255,7 +219,7 @@
       "status": "",
       "note": "",
       "url": "https://train.dk/kalender/lord-siva-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/5b8733e36c8828d8d2cf13aee1bc282556f40914-2141x3211.tif?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/1eba4f0ebf154f5c0dfbf236082fac04d368ad21-2141x2526.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2026-12-12",
@@ -478,6 +442,15 @@
       "artist": "Luftens Helte",
       "venue": "m",
       "status": "Venteliste",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/luftens-helte",
+      "image": "https://www.datocms-assets.com/98810/1766135156-feature_30429.png?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-21",
+      "artist": "Luftens Helte",
+      "venue": "m",
+      "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/luftens-helte",
       "image": "https://www.datocms-assets.com/98810/1766135156-feature_30429.png?auto=format&fit=max&w=1200"
@@ -818,7 +791,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/warhaus-2027"
+      "url": "https://train.dk/kalender/warhaus-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/b74009c89f5fb62e27bdac99dd2c6603d061c757-2000x2392.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-02-11",
@@ -994,7 +968,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/sebastian-wolff-2027"
+      "url": "https://train.dk/kalender/sebastian-wolff-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/823fa64ec33ecc4d085f1b1b6f9416a917a9c58b-3612x3456.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-02-25",
@@ -1047,8 +1022,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/okaynico-2027",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/aa5f953bc17893f15f835b30f67e766ac21b28c5-3402x3751.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/okaynico-2027"
     },
     {
       "date": "2027-02-27",
@@ -1282,6 +1256,14 @@
       "note": "",
       "url": "https://train.dk/kalender/karl-pava-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/8b7f3429e50f7833d076df02e11e78032919ef92-4000x2666.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-07",
+      "artist": "Friða Saiya",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/frida-saiya-2027"
     }
   ]
 }

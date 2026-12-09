@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-08 15:50",
+  "opdateret": "2026-12-09 18:17",
   "vindue": [
-    "2026-12-08",
-    "2027-04-07"
+    "2026-12-09",
+    "2027-04-08"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -14,52 +14,25 @@
     "t": {
       "ok": true,
       "count": 79,
-      "hentet": "2026-12-08"
+      "hentet": "2026-12-09"
     },
     "v": {
       "ok": true,
       "count": 21,
-      "hentet": "2026-12-08"
+      "hentet": "2026-12-09"
     },
     "m": {
       "ok": true,
       "count": 30,
-      "hentet": "2026-12-08"
+      "hentet": "2026-12-09"
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-12-08"
+      "hentet": "2026-12-09"
     }
   },
   "events": [
-    {
-      "date": "2026-12-08",
-      "artist": "Panzerfaust",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/panzerfaust-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/fc739ee52beb20e60d29501aef4cb08fb695f455-1600x1067.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-08",
-      "artist": "Solistkoncert",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/solistkoncert-lea-sol-cello-2",
-      "image": "https://www.datocms-assets.com/98810/1795604435-valentinleafreja-29-05-2024-lysere-og-soft-mh.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-08",
-      "artist": "Syng! Syng! Syng!",
-      "venue": "m",
-      "status": "Venteliste",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/syng-syng-syng",
-      "image": "https://www.datocms-assets.com/98810/1751895628-feature_15832.jpg?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2026-12-09",
       "artist": "Julekoncert med RAMA Big Band",
@@ -120,7 +93,7 @@
       "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/handels-messias",
-      "image": "https://www.datocms-assets.com/98810/1796641860-feature_32498.jpg?auto=format&fit=max&w=1200"
+      "image": "https://www.datocms-assets.com/98810/1796819462-feature_32498.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-10",
@@ -147,7 +120,7 @@
       "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/handels-messias",
-      "image": "https://www.datocms-assets.com/98810/1796641860-feature_32498.jpg?auto=format&fit=max&w=1200"
+      "image": "https://www.datocms-assets.com/98810/1796819462-feature_32498.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2026-12-11",
@@ -472,6 +445,24 @@
       "note": "",
       "url": "https://train.dk/kalender/magtens-korridorer-2026",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/5ec9c29c4ffd81f85aba2e5df8471b7437223fe5-3000x2403.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2026-12-29",
+      "artist": "Nøddeknækkeren",
+      "venue": "m",
+      "status": "Venteliste",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/noddeknaekkeren",
+      "image": "https://www.datocms-assets.com/98810/1740559584-feature_26195.png?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2026-12-30",
+      "artist": "Nøddeknækkeren",
+      "venue": "m",
+      "status": "Udsolgt",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/noddeknaekkeren",
+      "image": "https://www.datocms-assets.com/98810/1740559584-feature_26195.png?auto=format&fit=max&w=1200"
     },
     {
       "date": "2027-01-08",
@@ -1022,7 +1013,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/okaynico-2027"
+      "url": "https://train.dk/kalender/okaynico-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/aa5f953bc17893f15f835b30f67e766ac21b28c5-3402x3751.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-02-27",
@@ -1263,7 +1255,17 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/frida-saiya-2027"
+      "url": "https://train.dk/kalender/frida-saiya-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/70a3adb14e3f6e9f113b21c5567e18504a20abc5-4000x2857.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-08",
+      "artist": "Dina Ögon",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/dina-ogon-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/fe149324cdc7c4a6793f687e5f7b56b692d30036-4000x2667.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     }
   ]
 }

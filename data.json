@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-09 18:17",
+  "opdateret": "2026-12-10 20:02",
   "vindue": [
-    "2026-12-09",
-    "2027-04-08"
+    "2026-12-10",
+    "2027-04-09"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,53 +13,26 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 79,
-      "hentet": "2026-12-09"
+      "count": 80,
+      "hentet": "2026-12-10"
     },
     "v": {
       "ok": true,
-      "count": 21,
-      "hentet": "2026-12-09"
+      "count": 23,
+      "hentet": "2026-12-10"
     },
     "m": {
-      "ok": true,
-      "count": 30,
-      "hentet": "2026-12-09"
+      "ok": false,
+      "fejl": "0 koncerter fundet efter flere forsøg — siden kan have ændret sig",
+      "beholdt": 28
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-12-09"
+      "hentet": "2026-12-10"
     }
   },
   "events": [
-    {
-      "date": "2026-12-09",
-      "artist": "Julekoncert med RAMA Big Band",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/bigbandkoncert-6",
-      "image": "https://www.datocms-assets.com/98810/1796216436-2026-rama-aarhus_004_3000px_mh-ny.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-09",
-      "artist": "Kammerkoncert",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/kammerkoncert-6",
-      "image": "https://www.datocms-assets.com/98810/1788505233-rama_aarhus_header_kammermusik1-scaled-3.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-09",
-      "artist": "Ki!",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/ki-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/e3d6201b235cbf4956d82323087dfb6b2413c6ab-3054x3062.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
     {
       "date": "2026-12-10",
       "artist": "Benjamin Koppel",
@@ -866,6 +839,15 @@
     },
     {
       "date": "2027-02-18",
+      "artist": "Giant Sand & The Desoto Caucus",
+      "venue": "v",
+      "status": "",
+      "note": "",
+      "url": "https://voxhall.dk/koncerter/giant-sand-the-desoto-caucus/",
+      "image": "https://voxhall.dk/wp-content/uploads/2026/12/GiantSand-2.jpg"
+    },
+    {
+      "date": "2027-02-18",
       "artist": "MammaMia, Don't Stop Me Now",
       "venue": "f",
       "status": "",
@@ -1266,6 +1248,33 @@
       "note": "",
       "url": "https://train.dk/kalender/dina-ogon-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/fe149324cdc7c4a6793f687e5f7b56b692d30036-4000x2667.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-09",
+      "artist": "BLEEDER",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/bleeder-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/fef6a1df6cc54a3a6ddc3784215ffb2fa1c794f2-1600x1606.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-09",
+      "artist": "KEDDE",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/kedde-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/4d6fcdc68217fe571bc4b86ea745facf7053bb9f-3149x3936.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-09",
+      "artist": "Ye Vagabonds",
+      "venue": "v",
+      "status": "",
+      "note": "",
+      "url": "https://voxhall.dk/koncerter/ye-vagabonds-2/",
+      "image": "https://voxhall.dk/wp-content/uploads/2026/09/YEVAGABONDS-2.jpg"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-10 20:02",
+  "opdateret": "2026-12-11 21:15",
   "vindue": [
-    "2026-12-10",
-    "2027-04-09"
+    "2026-12-11",
+    "2027-04-10"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,79 +13,26 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 80,
-      "hentet": "2026-12-10"
+      "count": 81,
+      "hentet": "2026-12-11"
     },
     "v": {
       "ok": true,
-      "count": 23,
-      "hentet": "2026-12-10"
+      "count": 22,
+      "hentet": "2026-12-11"
     },
     "m": {
-      "ok": false,
-      "fejl": "0 koncerter fundet efter flere forsøg — siden kan have ændret sig",
-      "beholdt": 28
+      "ok": true,
+      "count": 30,
+      "hentet": "2026-12-11"
     },
     "f": {
       "ok": true,
-      "count": 8,
-      "hentet": "2026-12-10"
+      "count": 7,
+      "hentet": "2026-12-11"
     }
   },
   "events": [
-    {
-      "date": "2026-12-10",
-      "artist": "Benjamin Koppel",
-      "venue": "f",
-      "status": "",
-      "note": "",
-      "url": "https://friheden.dk/arrangementer/hermans/benjamin-koppel-jazz-galla-christmas"
-    },
-    {
-      "date": "2026-12-10",
-      "artist": "Berg",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/berg-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/e17a15e1e634275185dc7fa45edf834941fa3378-2255x2512.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-10",
-      "artist": "Guitaraften",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/guitaraften-8",
-      "image": "https://www.datocms-assets.com/98810/1717079749-guitar-klassisk-2.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-10",
-      "artist": "Händels Messias",
-      "venue": "m",
-      "status": "Få tilbage",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/handels-messias",
-      "image": "https://www.datocms-assets.com/98810/1796819462-feature_32498.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-10",
-      "artist": "London Community Gospel Choir",
-      "venue": "m",
-      "status": "Få tilbage",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/london-community-gospel-choir",
-      "image": "https://www.datocms-assets.com/98810/1779264015-feature_33927.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-10",
-      "artist": "Smag På Dig Selv + Support CHÆK",
-      "venue": "v",
-      "status": "",
-      "note": "",
-      "url": "https://voxhall.dk/koncerter/smag-paa-dig-selv/",
-      "image": "https://voxhall.dk/wp-content/uploads/2026/01/SmagPaaDigSelv-2.jpg"
-    },
     {
       "date": "2026-12-11",
       "artist": "Händels Messias",
@@ -99,7 +46,7 @@
       "date": "2026-12-11",
       "artist": "Juleshowet med Danmarks Underholdningsorkester",
       "venue": "m",
-      "status": "",
+      "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/juleshowet-med-danmarks-underholdningsorkester",
       "image": "https://www.datocms-assets.com/98810/1774429231-feature_32937.png?auto=format&fit=max&w=1200"
@@ -108,7 +55,7 @@
       "date": "2026-12-11",
       "artist": "Mike Andersen",
       "venue": "m",
-      "status": "Udsolgt",
+      "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/mike-andersen",
       "image": "https://www.datocms-assets.com/98810/1748605839-feature_28262.png?auto=format&fit=max&w=1200"
@@ -438,6 +385,24 @@
       "image": "https://www.datocms-assets.com/98810/1740559584-feature_26195.png?auto=format&fit=max&w=1200"
     },
     {
+      "date": "2027-01-06",
+      "artist": "DR Big Bands nytårskoncert",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/dr-big-bands-nytarskoncert",
+      "image": "https://www.datocms-assets.com/98810/1782202244-feature_34846.png?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-01-07",
+      "artist": "Nytårsgalla",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/nytarsgalla",
+      "image": "https://www.datocms-assets.com/98810/1787662270-feature_32502.jpg?auto=format&fit=max&w=1200"
+    },
+    {
       "date": "2027-01-08",
       "artist": "Iceage",
       "venue": "v",
@@ -445,6 +410,15 @@
       "note": "",
       "url": "https://voxhall.dk/koncerter/iceage-2/",
       "image": "https://voxhall.dk/wp-content/uploads/2026/05/Iceage-2.jpg"
+    },
+    {
+      "date": "2027-01-08",
+      "artist": "Peter Sommer",
+      "venue": "m",
+      "status": "Venteliste",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/peter-sommer",
+      "image": "https://www.datocms-assets.com/98810/1788939064-feature_35025.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2027-01-08",
@@ -466,6 +440,15 @@
     },
     {
       "date": "2027-01-09",
+      "artist": "Nytårsgalla",
+      "venue": "m",
+      "status": "Få tilbage",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/nytarsgalla",
+      "image": "https://www.datocms-assets.com/98810/1787662270-feature_32502.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-01-09",
       "artist": "Wesmo",
       "venue": "t",
       "status": "Udsolgt",
@@ -481,6 +464,15 @@
       "note": "",
       "url": "https://train.dk/kalender/davidbowie80-2027-2",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/d50eaa4639f73163586bb6a187b21c3102ca9c73-1684x2381.png?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-01-10",
+      "artist": "Tonicas nytårskoncert",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/tonicas-nytarskoncert",
+      "image": "https://www.datocms-assets.com/98810/1791197759-feature_35392.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2027-01-15",
@@ -1232,6 +1224,15 @@
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/8b7f3429e50f7833d076df02e11e78032919ef92-4000x2666.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
+      "date": "2027-04-03",
+      "artist": "Østkyst Hustlers",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/oestkyst-hustlers-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/810e780fc4e045a6172081a1b2a0a416b2daf20f-1600x1600.png?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
       "date": "2027-04-07",
       "artist": "Friða Saiya",
       "venue": "t",
@@ -1275,6 +1276,15 @@
       "note": "",
       "url": "https://voxhall.dk/koncerter/ye-vagabonds-2/",
       "image": "https://voxhall.dk/wp-content/uploads/2026/09/YEVAGABONDS-2.jpg"
+    },
+    {
+      "date": "2027-04-10",
+      "artist": "Psyched Up Janis",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/psyched-up-janis-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/ca0a7dde062aa86f8983bc8050fe617651bd36e3-2033x2607.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     }
   ]
 }

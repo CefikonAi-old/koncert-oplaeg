@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-12 19:59",
+  "opdateret": "2026-12-13 19:24",
   "vindue": [
-    "2026-12-12",
-    "2027-04-11"
+    "2026-12-13",
+    "2027-04-12"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,89 +13,26 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 81,
-      "hentet": "2026-12-12"
+      "count": 76,
+      "hentet": "2026-12-13"
     },
     "v": {
       "ok": true,
       "count": 22,
-      "hentet": "2026-12-12"
+      "hentet": "2026-12-13"
     },
     "m": {
       "ok": true,
-      "count": 26,
-      "hentet": "2026-12-12"
+      "count": 27,
+      "hentet": "2026-12-13"
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-12-12"
+      "hentet": "2026-12-13"
     }
   },
   "events": [
-    {
-      "date": "2026-12-12",
-      "artist": "Allen Anjeh",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/allen-anjeh-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/3aedddc4260de83d94499418917b3493982c286b-3199x4000.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-12",
-      "artist": "Hymns From Nineveh",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/hymns-from-nineveh-2026-2",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/c8cad47102b1cc0a3075fdf77170475aac947903-2618x3920.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-12",
-      "artist": "Hymns From Nineveh",
-      "venue": "t",
-      "status": "Udsolgt",
-      "note": "",
-      "url": "https://train.dk/kalender/hymns-from-nineveh-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/c8cad47102b1cc0a3075fdf77170475aac947903-2618x3920.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-12",
-      "artist": "Lord Siva",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/lord-siva-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/1eba4f0ebf154f5c0dfbf236082fac04d368ad21-2141x2526.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-12",
-      "artist": "Niah Steiner × ANKAH",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/niah-steiner-ankah-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/af2be8daf8375ca5ed944b3c43b75cb893ac58b6-1600x1600.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-12",
-      "artist": "Platt-Form",
-      "venue": "m",
-      "status": "Få tilbage",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/platt-form",
-      "image": "https://www.datocms-assets.com/98810/1779433214-feature_34149.png?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-12",
-      "artist": "Skammerens Døtre",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/skammerens-doetre-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/52fe9f3c2454c466d8f2cc598aa02ad28c5a533a-4187x4553.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
     {
       "date": "2026-12-13",
       "artist": "Kammerkoncert: Fløjtekvintet",
@@ -118,7 +55,7 @@
       "date": "2026-12-13",
       "artist": "Stig Rossen Julekoncert",
       "venue": "m",
-      "status": "Få tilbage",
+      "status": "",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/stig-rossen-julekoncert",
       "image": "https://www.datocms-assets.com/98810/1774004431-feature_25914.jpg?auto=format&fit=max&w=1200"
@@ -449,12 +386,30 @@
     },
     {
       "date": "2027-01-15",
+      "artist": "Nytårsgalla",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/nytarsgalla",
+      "image": "https://www.datocms-assets.com/98810/1787662270-feature_32502.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-01-15",
       "artist": "Then Comes Silence × Agent Side Grinder",
       "venue": "t",
       "status": "",
       "note": "",
       "url": "https://train.dk/kalender/thencomessilence-agentsidegrinder-2026",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/70f2dc3eddd57dbd8f3f61e478dd963b6c317767-1600x1240.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-01-16",
+      "artist": "Nytårsgalla",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/nytarsgalla",
+      "image": "https://www.datocms-assets.com/98810/1787662270-feature_32502.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2027-01-16",
@@ -1257,6 +1212,15 @@
       "status": "",
       "note": "",
       "url": "https://friheden.dk/arrangementer/hermans/the-high-kings"
+    },
+    {
+      "date": "2027-04-12",
+      "artist": "Tamikrest",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/tamikrest-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/0976d3c2bbabc4a79880be74efa545e37f8753a5-3556x4000.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     }
   ]
 }

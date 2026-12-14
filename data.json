@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-13 19:24",
+  "opdateret": "2026-12-14 21:26",
   "vindue": [
-    "2026-12-13",
-    "2027-04-12"
+    "2026-12-14",
+    "2027-04-13"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,62 +13,26 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 76,
-      "hentet": "2026-12-13"
+      "count": 75,
+      "hentet": "2026-12-14"
     },
     "v": {
       "ok": true,
       "count": 22,
-      "hentet": "2026-12-13"
+      "hentet": "2026-12-14"
     },
     "m": {
-      "ok": true,
-      "count": 27,
-      "hentet": "2026-12-13"
+      "ok": false,
+      "fejl": "0 koncerter fundet efter flere forsøg — siden kan have ændret sig",
+      "beholdt": 24
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-12-13"
+      "hentet": "2026-12-14"
     }
   },
   "events": [
-    {
-      "date": "2026-12-13",
-      "artist": "Kammerkoncert: Fløjtekvintet",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/kammerkoncert-flojtekvintet",
-      "image": "https://www.datocms-assets.com/98810/1790364647-feature_32500.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-13",
-      "artist": "Klavermatiné",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/klavermatine-13",
-      "image": "https://www.datocms-assets.com/98810/1773910857-gradus-foto-nabe-og-dalgaard-i-lille-sal-mh_ny.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-13",
-      "artist": "Stig Rossen Julekoncert",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/stig-rossen-julekoncert",
-      "image": "https://www.datocms-assets.com/98810/1774004431-feature_25914.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-13",
-      "artist": "Trolds Magiske Juleturné",
-      "venue": "t",
-      "status": "",
-      "note": "Tjek type: ser ud til at være en forestilling",
-      "url": "https://train.dk/kalender/trolds-magiske-juleturne-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/b1a04bc8fe7c674f14a24ed41e062f0183118c88-1600x1612.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
     {
       "date": "2026-12-14",
       "artist": "Going Out",

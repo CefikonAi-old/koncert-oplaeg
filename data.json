@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-14 21:26",
+  "opdateret": "2026-12-16 00:41",
   "vindue": [
-    "2026-12-14",
-    "2027-04-13"
+    "2026-12-16",
+    "2027-04-15"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,65 +13,29 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 75,
-      "hentet": "2026-12-14"
+      "count": 78,
+      "hentet": "2026-12-16"
     },
     "v": {
       "ok": true,
       "count": 22,
-      "hentet": "2026-12-14"
+      "hentet": "2026-12-16"
     },
     "m": {
-      "ok": false,
-      "fejl": "0 koncerter fundet efter flere forsøg — siden kan have ændret sig",
-      "beholdt": 24
+      "ok": true,
+      "count": 26,
+      "hentet": "2026-12-16"
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-12-14"
+      "hentet": "2026-12-16"
     }
   },
   "events": [
     {
-      "date": "2026-12-14",
-      "artist": "Going Out",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/going-out-expo",
-      "image": "https://www.datocms-assets.com/98810/1795683635-expo-going-out-poster-final-v2-mh.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-14",
-      "artist": "Sissel Kyrkjebø",
-      "venue": "m",
-      "status": "Få tilbage",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/sissel-kyrkjebo",
-      "image": "https://www.datocms-assets.com/98810/1774456221-feature_26511.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-15",
-      "artist": "Solistkoncert",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/solistkoncert-madeleine-fatland-nilsen-klarinet-2",
-      "image": "https://www.datocms-assets.com/98810/1731315620-klarinet.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-15",
-      "artist": "Trine Therkelsen",
-      "venue": "m",
-      "status": "Venteliste",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/trine-therkelsen",
-      "image": "https://www.datocms-assets.com/98810/1772786430-feature_32800.png?auto=format&fit=max&w=1200"
-    },
-    {
       "date": "2026-12-16",
-      "artist": "Demensvenlig koncert",
+      "artist": "Demensvenlig koncert, Sang/Kor",
       "venue": "m",
       "status": "Få tilbage",
       "note": "",
@@ -190,7 +154,7 @@
       "date": "2026-12-20",
       "artist": "Luftens Helte",
       "venue": "m",
-      "status": "Venteliste",
+      "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/luftens-helte",
       "image": "https://www.datocms-assets.com/98810/1766135156-feature_30429.png?auto=format&fit=max&w=1200"
@@ -235,7 +199,7 @@
       "date": "2026-12-30",
       "artist": "Nøddeknækkeren",
       "venue": "m",
-      "status": "Udsolgt",
+      "status": "Venteliste",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/noddeknaekkeren",
       "image": "https://www.datocms-assets.com/98810/1740559584-feature_26195.png?auto=format&fit=max&w=1200"
@@ -368,6 +332,15 @@
     },
     {
       "date": "2027-01-16",
+      "artist": "Niels Lan Doky",
+      "venue": "m",
+      "status": "Få tilbage",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/niels-lan-doky",
+      "image": "https://www.datocms-assets.com/98810/1783497619-feature_34904.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-01-16",
       "artist": "Nytårsgalla",
       "venue": "m",
       "status": "",
@@ -393,6 +366,33 @@
       "url": "https://friheden.dk/arrangementer/hermans/aarets-nytaarskoncert"
     },
     {
+      "date": "2027-01-18",
+      "artist": "Syng! Syng! Syng!",
+      "venue": "m",
+      "status": "Venteliste",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/syng-syng-syng",
+      "image": "https://www.datocms-assets.com/98810/1751895628-feature_15832.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-01-21",
+      "artist": "De fire årstider",
+      "venue": "m",
+      "status": "Få tilbage",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/de-fire-arstider",
+      "image": "https://www.datocms-assets.com/98810/1774306919-feature_32508.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-01-21",
+      "artist": "Knud Romer & Mikael K",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/knud-romer-mikael-k",
+      "image": "https://www.datocms-assets.com/98810/1775729129-feature_32986.png?auto=format&fit=max&w=1200"
+    },
+    {
       "date": "2027-01-21",
       "artist": "Mattias Kolstrup",
       "venue": "t",
@@ -400,6 +400,15 @@
       "note": "",
       "url": "https://train.dk/kalender/mattias-kolstrup-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/8658083c37623acadd1d9d0500f31ce7d5339a0a-3119x2559.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-01-22",
+      "artist": "De fire årstider",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/de-fire-arstider",
+      "image": "https://www.datocms-assets.com/98810/1774306919-feature_32508.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2027-01-22",
@@ -427,6 +436,15 @@
       "note": "",
       "url": "https://voxhall.dk/koncerter/roben-knud/",
       "image": "https://voxhall.dk/wp-content/uploads/2026/04/RobenKnud.jpg"
+    },
+    {
+      "date": "2027-01-22",
+      "artist": "Tigeroak",
+      "venue": "m",
+      "status": "Få tilbage",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/tigeroak",
+      "image": "https://www.datocms-assets.com/98810/1790337654-tigeroak_hjemmeside.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2027-01-23",
@@ -683,8 +701,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/eee-gee-2027-2",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/fcf294818ad15c9f12c4a83c8bc7d5ef0db42df6-4480x5678.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/eee-gee-2027-2"
     },
     {
       "date": "2027-02-13",
@@ -1022,8 +1039,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/gaardsangerne-fra-thy-2027",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/f73c554175898254e85597ebc7e1d3978eaf5361-3543x2657.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/gaardsangerne-fra-thy-2027"
     },
     {
       "date": "2027-03-17",
@@ -1040,8 +1056,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/jonathan-2027",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/c01218ace64711c1e508ec26126418aa299fb245-1600x1671.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/jonathan-2027"
     },
     {
       "date": "2027-03-26",
@@ -1185,6 +1200,33 @@
       "note": "",
       "url": "https://train.dk/kalender/tamikrest-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/0976d3c2bbabc4a79880be74efa545e37f8753a5-3556x4000.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-14",
+      "artist": "Esben Just All Stars",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/esben-just-all-stars-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/6e883c0034ad22e0db428e8cd38a284cecf45174-3509x3508.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-15",
+      "artist": "Rosa",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/rosa-2026",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/5f9af093fafebaa868617b54ca8d9cacbc1c2713-3685x3892.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-15",
+      "artist": "Søn",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/soen-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/2ef3419b5b40514ef6218d30e3de79576fa026ea-1600x2107.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     }
   ]
 }

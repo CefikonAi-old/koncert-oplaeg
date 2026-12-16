@@ -1,5 +1,5 @@
 {
-  "opdateret": "2026-12-16 00:41",
+  "opdateret": "2026-12-16 15:34",
   "vindue": [
     "2026-12-16",
     "2027-04-15"
@@ -23,7 +23,7 @@
     },
     "m": {
       "ok": true,
-      "count": 26,
+      "count": 25,
       "hentet": "2026-12-16"
     },
     "f": {
@@ -33,15 +33,6 @@
     }
   },
   "events": [
-    {
-      "date": "2026-12-16",
-      "artist": "Demensvenlig koncert, Sang/Kor",
-      "venue": "m",
-      "status": "Få tilbage",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/demensvenlig-koncert",
-      "image": "https://www.datocms-assets.com/98810/1758724075-feature_23796.jpg?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2026-12-16",
       "artist": "Morgensang i Musikhuset",
@@ -701,7 +692,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/eee-gee-2027-2"
+      "url": "https://train.dk/kalender/eee-gee-2027-2",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/fcf294818ad15c9f12c4a83c8bc7d5ef0db42df6-4480x5678.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-02-13",
@@ -1039,7 +1031,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/gaardsangerne-fra-thy-2027"
+      "url": "https://train.dk/kalender/gaardsangerne-fra-thy-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/f73c554175898254e85597ebc7e1d3978eaf5361-3543x2657.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-03-17",
@@ -1056,7 +1049,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/jonathan-2027"
+      "url": "https://train.dk/kalender/jonathan-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/c01218ace64711c1e508ec26126418aa299fb245-1600x1671.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-03-26",

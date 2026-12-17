@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-16 15:34",
+  "opdateret": "2026-12-17 11:11",
   "vindue": [
-    "2026-12-16",
-    "2027-04-15"
+    "2026-12-17",
+    "2027-04-16"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,44 +13,26 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 78,
-      "hentet": "2026-12-16"
+      "count": 81,
+      "hentet": "2026-12-17"
     },
     "v": {
       "ok": true,
       "count": 22,
-      "hentet": "2026-12-16"
+      "hentet": "2026-12-17"
     },
     "m": {
       "ok": true,
-      "count": 25,
-      "hentet": "2026-12-16"
+      "count": 24,
+      "hentet": "2026-12-17"
     },
     "f": {
       "ok": true,
       "count": 8,
-      "hentet": "2026-12-16"
+      "hentet": "2026-12-17"
     }
   },
   "events": [
-    {
-      "date": "2026-12-16",
-      "artist": "Morgensang i Musikhuset",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/morgensang-i-musikhuset",
-      "image": "https://www.datocms-assets.com/98810/1718456220-margrethe-debel-morgensang-1920-x-1980.png?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-16",
-      "artist": "Solistkoncert",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/solistkoncert-eos-string-quartet",
-      "image": "https://www.datocms-assets.com/98810/1796115635-sepfestival26_eos_foto-toke-bjoerneboe-4-mh-scaled.jpg?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2026-12-17",
       "artist": "Electric Guitars",
@@ -334,7 +316,7 @@
       "date": "2027-01-16",
       "artist": "Nytårsgalla",
       "venue": "m",
-      "status": "",
+      "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/nytarsgalla",
       "image": "https://www.datocms-assets.com/98810/1787662270-feature_32502.jpg?auto=format&fit=max&w=1200"
@@ -396,7 +378,7 @@
       "date": "2027-01-22",
       "artist": "De fire årstider",
       "venue": "m",
-      "status": "",
+      "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/de-fire-arstider",
       "image": "https://www.datocms-assets.com/98810/1774306919-feature_32508.jpg?auto=format&fit=max&w=1200"
@@ -454,6 +436,15 @@
       "note": "",
       "url": "https://train.dk/kalender/juno-standart-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/3ca06163fd6be34e0d36d19d3303497ef2305e23-1920x1080.png?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-01-23",
+      "artist": "Marmen Quartet og Mathias Kjøller",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/marmen-quartet-og-mathias-kjoller",
+      "image": "https://www.datocms-assets.com/98810/1782203441-feature_34218.png?auto=format&fit=max&w=1200"
     },
     {
       "date": "2027-01-23",
@@ -1153,6 +1144,15 @@
     },
     {
       "date": "2027-04-09",
+      "artist": "DEPHCON: Loke Deph + Context",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/dephcon-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/e14bb470a6bc7ccbe3d29e529818bb71b4e440fd-3092x3092.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-09",
       "artist": "KEDDE",
       "venue": "t",
       "status": "",
@@ -1221,6 +1221,24 @@
       "note": "",
       "url": "https://train.dk/kalender/soen-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/2ef3419b5b40514ef6218d30e3de79576fa026ea-1600x2107.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-16",
+      "artist": "Barselona",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/barselona-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/20bc16bcb98a32cd09ea1f5744c9de71a7d467dd-2025x1921.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-16",
+      "artist": "Bersærk",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/bersaerk-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/841b2ad0e16a83da558cfec209dbb1fd88f58793-3000x3000.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     }
   ]
 }

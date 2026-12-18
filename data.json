@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-17 11:11",
+  "opdateret": "2026-12-18 10:44",
   "vindue": [
-    "2026-12-17",
-    "2027-04-16"
+    "2026-12-18",
+    "2027-04-17"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,53 +13,26 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 81,
-      "hentet": "2026-12-17"
+      "count": 82,
+      "hentet": "2026-12-18"
     },
     "v": {
       "ok": true,
-      "count": 22,
-      "hentet": "2026-12-17"
+      "count": 21,
+      "hentet": "2026-12-18"
     },
     "m": {
       "ok": true,
-      "count": 24,
-      "hentet": "2026-12-17"
+      "count": 26,
+      "hentet": "2026-12-18"
     },
     "f": {
-      "ok": true,
-      "count": 8,
-      "hentet": "2026-12-17"
+      "ok": false,
+      "fejl": "0 koncerter fundet efter flere forsøg — siden kan have ændret sig",
+      "beholdt": 8
     }
   },
   "events": [
-    {
-      "date": "2026-12-17",
-      "artist": "Electric Guitars",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/electric-guitars-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/ee456d388f77ad6f7957aaeed6643ee82b9496c6-4961x3508.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-17",
-      "artist": "Julie Berthelsen",
-      "venue": "m",
-      "status": "Venteliste",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/julie-berthelsen",
-      "image": "https://www.datocms-assets.com/98810/1710429810-feature_18272.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-17",
-      "artist": "Self Deception & Ankor + Support Lauren Babic",
-      "venue": "v",
-      "status": "",
-      "note": "",
-      "url": "https://voxhall.dk/koncerter/self-deception-ankor-support-lauren-babic/",
-      "image": "https://voxhall.dk/wp-content/uploads/2026/05/Self-Deception-2.jpg"
-    },
     {
       "date": "2026-12-18",
       "artist": "Caroline Castell & Lise Baastrup",
@@ -197,7 +170,7 @@
     },
     {
       "date": "2027-01-08",
-      "artist": "Iceage",
+      "artist": "Iceage + Support Haloplus+",
       "venue": "v",
       "status": "",
       "note": "",
@@ -316,7 +289,7 @@
       "date": "2027-01-16",
       "artist": "Nytårsgalla",
       "venue": "m",
-      "status": "Få tilbage",
+      "status": "",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/nytarsgalla",
       "image": "https://www.datocms-assets.com/98810/1787662270-feature_32502.jpg?auto=format&fit=max&w=1200"
@@ -378,7 +351,7 @@
       "date": "2027-01-22",
       "artist": "De fire årstider",
       "venue": "m",
-      "status": "Få tilbage",
+      "status": "",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/de-fire-arstider",
       "image": "https://www.datocms-assets.com/98810/1774306919-feature_32508.jpg?auto=format&fit=max&w=1200"
@@ -421,6 +394,15 @@
     },
     {
       "date": "2027-01-23",
+      "artist": "Bo Evers",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/bo-evers",
+      "image": "https://www.datocms-assets.com/98810/1789587937-feature_35257.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-01-23",
       "artist": "Hvalfugl",
       "venue": "v",
       "status": "",
@@ -454,6 +436,24 @@
       "note": "",
       "url": "https://train.dk/kalender/oilly-wallace-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/1d8b04aa8b11e4c559a7d5d0135f5392ace8c64f-3000x2753.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-01-24",
+      "artist": "Kammerkoncert: Fløjte- og strygekvartet",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/kammerkoncert-flojte-og-strygekvartet",
+      "image": "https://www.datocms-assets.com/98810/1791829845-feature_32509.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-01-24",
+      "artist": "Tina Dickow",
+      "venue": "m",
+      "status": "Venteliste",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/tina-dickow",
+      "image": "https://www.datocms-assets.com/98810/1776672023-feature_33723.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2027-01-29",
@@ -546,7 +546,7 @@
     },
     {
       "date": "2027-02-04",
-      "artist": "The Mary Wallopers",
+      "artist": "The Mary Wallopers + Support Brògeal",
       "venue": "v",
       "status": "",
       "note": "",
@@ -1239,6 +1239,24 @@
       "note": "",
       "url": "https://train.dk/kalender/bersaerk-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/841b2ad0e16a83da558cfec209dbb1fd88f58793-3000x3000.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-17",
+      "artist": "Laura Veirs",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/laura-veirs-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/722a6908f0ec3d1890d71e38068a1adc79f71191-3000x3261.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-17",
+      "artist": "Marie Key",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/marie-key-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/eebfae70370e58b88d28d025c43a9f6376442044-3786x3300.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     }
   ]
 }

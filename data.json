@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-18 10:44",
+  "opdateret": "2026-12-19 10:16",
   "vindue": [
-    "2026-12-18",
-    "2027-04-17"
+    "2026-12-19",
+    "2027-04-18"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,18 +13,18 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 82,
-      "hentet": "2026-12-18"
+      "count": 80,
+      "hentet": "2026-12-19"
     },
     "v": {
       "ok": true,
       "count": 21,
-      "hentet": "2026-12-18"
+      "hentet": "2026-12-19"
     },
     "m": {
       "ok": true,
-      "count": 26,
-      "hentet": "2026-12-18"
+      "count": 25,
+      "hentet": "2026-12-19"
     },
     "f": {
       "ok": false,
@@ -33,42 +33,6 @@
     }
   },
   "events": [
-    {
-      "date": "2026-12-18",
-      "artist": "Caroline Castell & Lise Baastrup",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/caroline-castell-lise-baastrup",
-      "image": "https://www.datocms-assets.com/98810/1778486418-feature_33979.png?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-18",
-      "artist": "Debutkoncert",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/debutkoncert-frederik-sass-meyer-elektronisk-komposition",
-      "image": "https://www.datocms-assets.com/98810/1762340427-1z0b0971-header-scaled.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-18",
-      "artist": "MOR",
-      "venue": "t",
-      "status": "Udsolgt",
-      "note": "",
-      "url": "https://train.dk/kalender/mor-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/4f4af00cc36765e3b5342ceec0df8248db4a0873-3200x4000.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-18",
-      "artist": "Pretty Maids",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/pretty-maids-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/91ad29fa8a62f5d89c4cc38b7737c91ffdf4082c-2048x1366.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
     {
       "date": "2026-12-19",
       "artist": "Dreamers' Circus",
@@ -154,7 +118,7 @@
       "date": "2027-01-06",
       "artist": "DR Big Bands nytårskoncert",
       "venue": "m",
-      "status": "",
+      "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/dr-big-bands-nytarskoncert",
       "image": "https://www.datocms-assets.com/98810/1782202244-feature_34846.png?auto=format&fit=max&w=1200"
@@ -448,6 +412,15 @@
     },
     {
       "date": "2027-01-24",
+      "artist": "Tina Dickow",
+      "venue": "m",
+      "status": "Venteliste",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/tina-dickow",
+      "image": "https://www.datocms-assets.com/98810/1776672023-feature_33723.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-01-25",
       "artist": "Tina Dickow",
       "venue": "m",
       "status": "Venteliste",

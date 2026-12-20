@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-19 10:16",
+  "opdateret": "2026-12-20 10:21",
   "vindue": [
-    "2026-12-19",
-    "2027-04-18"
+    "2026-12-20",
+    "2027-04-19"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,18 +13,18 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 80,
-      "hentet": "2026-12-19"
+      "count": 78,
+      "hentet": "2026-12-20"
     },
     "v": {
       "ok": true,
       "count": 21,
-      "hentet": "2026-12-19"
+      "hentet": "2026-12-20"
     },
     "m": {
       "ok": true,
-      "count": 25,
-      "hentet": "2026-12-19"
+      "count": 29,
+      "hentet": "2026-12-20"
     },
     "f": {
       "ok": false,
@@ -33,24 +33,6 @@
     }
   },
   "events": [
-    {
-      "date": "2026-12-19",
-      "artist": "Dreamers' Circus",
-      "venue": "m",
-      "status": "Få tilbage",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/dreamers-circus",
-      "image": "https://www.datocms-assets.com/98810/1777368660-feature_33856.png?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-19",
-      "artist": "TooManyLeftHands",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/toomanylefthands-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/449d9f223b639c319a9f7839df9e2d6d9524b075-3607x3501.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
     {
       "date": "2026-12-20",
       "artist": "Gradus Julekoncert",
@@ -429,6 +411,42 @@
       "image": "https://www.datocms-assets.com/98810/1776672023-feature_33723.jpg?auto=format&fit=max&w=1200"
     },
     {
+      "date": "2027-01-28",
+      "artist": "Calby",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/calby",
+      "image": "https://www.datocms-assets.com/98810/1775538121-feature_33238.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-01-28",
+      "artist": "Demensvenlig koncert, Sang/Kor",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/demensvenlig-koncert",
+      "image": "https://www.datocms-assets.com/98810/1758724075-feature_23796.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-01-28",
+      "artist": "Jean-Efflam Bavouzet",
+      "venue": "m",
+      "status": "Venteliste",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/jean-efflam-bavouzet",
+      "image": "https://www.datocms-assets.com/98810/1775719226-feature_33247.png?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-01-28",
+      "artist": "Morgensang i Musikhuset",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/morgensang-i-musikhuset",
+      "image": "https://www.datocms-assets.com/98810/1718456220-margrethe-debel-morgensang-1920-x-1980.png?auto=format&fit=max&w=1200"
+    },
+    {
       "date": "2027-01-29",
       "artist": "Alien Force × Animalyze",
       "venue": "t",
@@ -436,6 +454,15 @@
       "note": "",
       "url": "https://train.dk/kalender/alien-force-animalyze-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/848b35ad37a1b866e4313859de7fd7d55ff7868b-2000x1321.png?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-01-29",
+      "artist": "Sibelius 2",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/sibelius-2",
+      "image": "https://www.datocms-assets.com/98810/1774306918-feature_32528.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2027-01-29",
@@ -1006,15 +1033,6 @@
       "note": "",
       "url": "https://train.dk/kalender/saad-tiouly-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/c0311b49ef229f62f32722b13acf29cb82bcf4d1-1920x1280.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2027-03-19",
-      "artist": "JONATHAN",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/jonathan-2027",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/c01218ace64711c1e508ec26126418aa299fb245-1600x1671.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-03-26",

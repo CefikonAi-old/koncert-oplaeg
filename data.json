@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-20 10:21",
+  "opdateret": "2026-12-21 12:13",
   "vindue": [
-    "2026-12-20",
-    "2027-04-19"
+    "2026-12-21",
+    "2027-04-20"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -14,17 +14,17 @@
     "t": {
       "ok": true,
       "count": 78,
-      "hentet": "2026-12-20"
+      "hentet": "2026-12-21"
     },
     "v": {
       "ok": true,
       "count": 21,
-      "hentet": "2026-12-20"
+      "hentet": "2026-12-21"
     },
     "m": {
       "ok": true,
-      "count": 29,
-      "hentet": "2026-12-20"
+      "count": 30,
+      "hentet": "2026-12-21"
     },
     "f": {
       "ok": false,
@@ -33,24 +33,6 @@
     }
   },
   "events": [
-    {
-      "date": "2026-12-20",
-      "artist": "Gradus Julekoncert",
-      "venue": "m",
-      "status": "",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/klavermatine-11",
-      "image": "https://www.datocms-assets.com/98810/1773910857-gradus-foto-nabe-og-dalgaard-i-lille-sal-mh_ny.jpg?auto=format&fit=max&w=1200"
-    },
-    {
-      "date": "2026-12-20",
-      "artist": "Luftens Helte",
-      "venue": "m",
-      "status": "Få tilbage",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/luftens-helte",
-      "image": "https://www.datocms-assets.com/98810/1766135156-feature_30429.png?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2026-12-21",
       "artist": "Luftens Helte",
@@ -510,6 +492,15 @@
     },
     {
       "date": "2027-02-03",
+      "artist": "Fyraftenskoncert: Musik mod strømmen",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/fyraftenskoncert-musik-mod-strommen",
+      "image": "https://www.datocms-assets.com/98810/1774306918-feature_32529.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-02-03",
       "artist": "Schæfer",
       "venue": "t",
       "status": "",
@@ -534,6 +525,24 @@
       "note": "",
       "url": "https://train.dk/kalender/hugorm-2027-4",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/13638ccb63f8b8c847f0ae6c3c500babba3bcac1-4189x5584.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-02-04",
+      "artist": "Percussion PLUS",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/percussion-plus-aabningskoncert",
+      "image": "https://www.datocms-assets.com/98810/1797570035-percussion_plus_mh_ny-3.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-02-04",
+      "artist": "Sjostakovitj 9",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/sjostakovitj-9",
+      "image": "https://www.datocms-assets.com/98810/1774306918-feature_32530.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2027-02-04",

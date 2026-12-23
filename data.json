@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-22 11:59",
+  "opdateret": "2026-12-23 11:46",
   "vindue": [
-    "2026-12-22",
-    "2027-04-21"
+    "2026-12-23",
+    "2027-04-22"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,18 +13,18 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 78,
-      "hentet": "2026-12-22"
+      "count": 80,
+      "hentet": "2026-12-23"
     },
     "v": {
       "ok": true,
       "count": 21,
-      "hentet": "2026-12-22"
+      "hentet": "2026-12-23"
     },
     "m": {
       "ok": true,
-      "count": 29,
-      "hentet": "2026-12-22"
+      "count": 31,
+      "hentet": "2026-12-23"
     },
     "f": {
       "ok": false,
@@ -582,6 +582,15 @@
     },
     {
       "date": "2027-02-06",
+      "artist": "360° Symfonisk Oplevelse",
+      "venue": "m",
+      "status": "Venteliste",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/360-symfonisk-oplevelse",
+      "image": "https://www.datocms-assets.com/98810/1783590111-1920_1980_ako-360-malte-bulow-photography-2026-6.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-02-06",
       "artist": "Hugorm",
       "venue": "t",
       "status": "",
@@ -606,6 +615,15 @@
       "note": "",
       "url": "https://train.dk/kalender/marcus-wav-2026",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/ecdfe708dc41a58e59023688ae8f4bbeca079bec-1840x1232.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-02-06",
+      "artist": "Wiener Johann Strauss Koncert-Galla",
+      "venue": "m",
+      "status": "Få tilbage",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/wiener-johann-strauss-koncert-galla",
+      "image": "https://www.datocms-assets.com/98810/1776683131-feature_33780.png?auto=format&fit=max&w=1200"
     },
     {
       "date": "2027-02-10",
@@ -917,6 +935,15 @@
       "note": "",
       "url": "https://train.dk/kalender/emil-de-waal-2026",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/62cc0738f16eedfd7e72c0ef33693ecbe5e9e81d-7589x6847.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-03-04",
+      "artist": "Loui Henderson",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/loui-henderson-2027-2",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/8eb8d94e2f3e72866a59cb4488f08d510576e396-3200x4000.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-03-05",
@@ -1248,6 +1275,15 @@
       "note": "",
       "url": "https://train.dk/kalender/marie-key-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/eebfae70370e58b88d28d025c43a9f6376442044-3786x3300.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-22",
+      "artist": "The Floor Is Made Of Lava",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/the-floor-is-made-of-lava-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/277d020310744d079283da532e8bdd746235fb34-3672x2652.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     }
   ]
 }

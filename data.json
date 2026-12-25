@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-24 11:51",
+  "opdateret": "2026-12-25 11:46",
   "vindue": [
-    "2026-12-24",
-    "2027-04-23"
+    "2026-12-25",
+    "2027-04-24"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,18 +13,18 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 82,
-      "hentet": "2026-12-24"
+      "count": 83,
+      "hentet": "2026-12-25"
     },
     "v": {
       "ok": true,
       "count": 22,
-      "hentet": "2026-12-24"
+      "hentet": "2026-12-25"
     },
     "m": {
       "ok": true,
       "count": 31,
-      "hentet": "2026-12-24"
+      "hentet": "2026-12-25"
     },
     "f": {
       "ok": false,
@@ -154,7 +154,7 @@
       "date": "2027-01-10",
       "artist": "Tonicas nytårskoncert",
       "venue": "m",
-      "status": "",
+      "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/tonicas-nytarskoncert",
       "image": "https://www.datocms-assets.com/98810/1791197759-feature_35392.jpg?auto=format&fit=max&w=1200"
@@ -933,8 +933,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/emil-de-waal-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/62cc0738f16eedfd7e72c0ef33693ecbe5e9e81d-7589x6847.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/emil-de-waal-2026"
     },
     {
       "date": "2027-03-04",
@@ -1228,8 +1227,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/rosa-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/5f9af093fafebaa868617b54ca8d9cacbc1c2713-3685x3892.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/rosa-2026"
     },
     {
       "date": "2027-04-15",
@@ -1311,6 +1309,15 @@
       "note": "",
       "url": "https://train.dk/kalender/oesten-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/6b3987d57d4415dc71a453c32737f87014359fdd-1600x1882.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-24",
+      "artist": "Kellermensch",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/kellermensch-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/3fa6ca47e44ecbfd90350c43bdee656a29408fb4-3963x4000.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     }
   ]
 }

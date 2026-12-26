@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-25 11:46",
+  "opdateret": "2026-12-26 11:15",
   "vindue": [
-    "2026-12-25",
-    "2027-04-24"
+    "2026-12-26",
+    "2027-04-25"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -14,17 +14,17 @@
     "t": {
       "ok": true,
       "count": 83,
-      "hentet": "2026-12-25"
+      "hentet": "2026-12-26"
     },
     "v": {
       "ok": true,
       "count": 22,
-      "hentet": "2026-12-25"
+      "hentet": "2026-12-26"
     },
     "m": {
       "ok": true,
       "count": 31,
-      "hentet": "2026-12-25"
+      "hentet": "2026-12-26"
     },
     "f": {
       "ok": false,
@@ -933,7 +933,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/emil-de-waal-2026"
+      "url": "https://train.dk/kalender/emil-de-waal-2026",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/62cc0738f16eedfd7e72c0ef33693ecbe5e9e81d-7589x6847.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-03-04",
@@ -1227,7 +1228,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/rosa-2026"
+      "url": "https://train.dk/kalender/rosa-2026",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/5f9af093fafebaa868617b54ca8d9cacbc1c2713-3685x3892.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-04-15",

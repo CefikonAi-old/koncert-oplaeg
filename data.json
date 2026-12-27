@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-26 11:15",
+  "opdateret": "2026-12-27 11:23",
   "vindue": [
-    "2026-12-26",
-    "2027-04-25"
+    "2026-12-27",
+    "2027-04-26"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -14,17 +14,17 @@
     "t": {
       "ok": true,
       "count": 83,
-      "hentet": "2026-12-26"
+      "hentet": "2026-12-27"
     },
     "v": {
       "ok": true,
       "count": 22,
-      "hentet": "2026-12-26"
+      "hentet": "2026-12-27"
     },
     "m": {
       "ok": true,
       "count": 31,
-      "hentet": "2026-12-26"
+      "hentet": "2026-12-27"
     },
     "f": {
       "ok": false,
@@ -270,7 +270,7 @@
       "date": "2027-01-22",
       "artist": "De fire årstider",
       "venue": "m",
-      "status": "",
+      "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/de-fire-arstider",
       "image": "https://www.datocms-assets.com/98810/1774306919-feature_32508.jpg?auto=format&fit=max&w=1200"

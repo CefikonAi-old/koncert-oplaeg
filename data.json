@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-27 11:23",
+  "opdateret": "2026-12-28 13:37",
   "vindue": [
-    "2026-12-27",
-    "2027-04-26"
+    "2026-12-28",
+    "2027-04-27"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -14,17 +14,17 @@
     "t": {
       "ok": true,
       "count": 83,
-      "hentet": "2026-12-27"
+      "hentet": "2026-12-28"
     },
     "v": {
       "ok": true,
       "count": 22,
-      "hentet": "2026-12-27"
+      "hentet": "2026-12-28"
     },
     "m": {
       "ok": true,
-      "count": 31,
-      "hentet": "2026-12-27"
+      "count": 32,
+      "hentet": "2026-12-28"
     },
     "f": {
       "ok": false,
@@ -618,6 +618,15 @@
     },
     {
       "date": "2027-02-06",
+      "artist": "Percussion PLUS -Teaterkoncert: In Memoriam Einar Nielsen",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/percussion-plus-teaterkoncert-in-memoriam-einar-nielsen",
+      "image": "https://www.datocms-assets.com/98810/1797570035-percussion_plus_mh_ny-2.jpg?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-02-06",
       "artist": "Wiener Johann Strauss Koncert-Galla",
       "venue": "m",
       "status": "Få tilbage",
@@ -1067,8 +1076,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/situationsfornaermelse-2027",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/8a51811a0fcc0e85957988f63faff09a86fbb62c-4000x2667.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/situationsfornaermelse-2027"
     },
     {
       "date": "2027-03-27",
@@ -1137,7 +1145,7 @@
       "date": "2027-04-07",
       "artist": "Friða Saiya",
       "venue": "t",
-      "status": "",
+      "status": "Udsolgt",
       "note": "",
       "url": "https://train.dk/kalender/frida-saiya-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/70a3adb14e3f6e9f113b21c5567e18504a20abc5-4000x2857.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
@@ -1235,7 +1243,7 @@
       "date": "2027-04-15",
       "artist": "Søn",
       "venue": "t",
-      "status": "",
+      "status": "Udsolgt",
       "note": "",
       "url": "https://train.dk/kalender/soen-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/2ef3419b5b40514ef6218d30e3de79576fa026ea-1600x2107.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"

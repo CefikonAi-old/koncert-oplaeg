@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-28 13:37",
+  "opdateret": "2026-12-29 12:58",
   "vindue": [
-    "2026-12-28",
-    "2027-04-27"
+    "2026-12-29",
+    "2027-04-28"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,18 +13,18 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 83,
-      "hentet": "2026-12-28"
+      "count": 82,
+      "hentet": "2026-12-29"
     },
     "v": {
       "ok": true,
       "count": 22,
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "m": {
       "ok": true,
       "count": 32,
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "f": {
       "ok": false,
@@ -33,15 +33,6 @@
     }
   },
   "events": [
-    {
-      "date": "2026-12-28",
-      "artist": "Infernal",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/infernal-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/21b05941e0e3f153bdb88a22f4a213811e63480d-3023x2481.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
     {
       "date": "2026-12-29",
       "artist": "Magtens Korridorer",
@@ -55,7 +46,7 @@
       "date": "2026-12-29",
       "artist": "Nøddeknækkeren",
       "venue": "m",
-      "status": "Venteliste",
+      "status": "Udsolgt",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/noddeknaekkeren",
       "image": "https://www.datocms-assets.com/98810/1740559584-feature_26195.png?auto=format&fit=max&w=1200"
@@ -64,7 +55,7 @@
       "date": "2026-12-30",
       "artist": "Nøddeknækkeren",
       "venue": "m",
-      "status": "Venteliste",
+      "status": "Udsolgt",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/noddeknaekkeren",
       "image": "https://www.datocms-assets.com/98810/1740559584-feature_26195.png?auto=format&fit=max&w=1200"
@@ -100,7 +91,7 @@
       "date": "2027-01-08",
       "artist": "Peter Sommer",
       "venue": "m",
-      "status": "Venteliste",
+      "status": "Få tilbage",
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/peter-sommer",
       "image": "https://www.datocms-assets.com/98810/1788939064-feature_35025.jpg?auto=format&fit=max&w=1200"
@@ -1076,7 +1067,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/situationsfornaermelse-2027"
+      "url": "https://train.dk/kalender/situationsfornaermelse-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/8a51811a0fcc0e85957988f63faff09a86fbb62c-4000x2667.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-03-27",

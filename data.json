@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-29 12:58",
+  "opdateret": "2026-12-30 12:09",
   "vindue": [
-    "2026-12-29",
-    "2027-04-28"
+    "2026-12-30",
+    "2027-04-29"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,18 +13,18 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 82,
-      "hentet": "2026-12-29"
+      "count": 81,
+      "hentet": "2026-12-30"
     },
     "v": {
       "ok": true,
       "count": 22,
-      "hentet": "2026-12-29"
+      "hentet": "2026-12-30"
     },
     "m": {
       "ok": true,
       "count": 32,
-      "hentet": "2026-12-29"
+      "hentet": "2026-12-30"
     },
     "f": {
       "ok": false,
@@ -33,24 +33,6 @@
     }
   },
   "events": [
-    {
-      "date": "2026-12-29",
-      "artist": "Magtens Korridorer",
-      "venue": "t",
-      "status": "",
-      "note": "",
-      "url": "https://train.dk/kalender/magtens-korridorer-2026",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/5ec9c29c4ffd81f85aba2e5df8471b7437223fe5-3000x2403.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
-    },
-    {
-      "date": "2026-12-29",
-      "artist": "Nøddeknækkeren",
-      "venue": "m",
-      "status": "Udsolgt",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/noddeknaekkeren",
-      "image": "https://www.datocms-assets.com/98810/1740559584-feature_26195.png?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2026-12-30",
       "artist": "Nøddeknækkeren",
@@ -624,6 +606,15 @@
       "note": "",
       "url": "https://www.musikhuset.dk/kalender/wiener-johann-strauss-koncert-galla",
       "image": "https://www.datocms-assets.com/98810/1776683131-feature_33780.png?auto=format&fit=max&w=1200"
+    },
+    {
+      "date": "2027-02-07",
+      "artist": "Percussion PLUS",
+      "venue": "m",
+      "status": "",
+      "note": "",
+      "url": "https://www.musikhuset.dk/kalender/percussion-plus-afslutningskoncert-extended",
+      "image": "https://www.datocms-assets.com/98810/1797570035-percussion_plus_mh_ny.jpg?auto=format&fit=max&w=1200"
     },
     {
       "date": "2027-02-10",

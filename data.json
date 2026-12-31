@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-30 12:09",
+  "opdateret": "2026-12-31 12:39",
   "vindue": [
-    "2026-12-30",
-    "2027-04-29"
+    "2026-12-31",
+    "2027-04-30"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -13,18 +13,18 @@
   "status": {
     "t": {
       "ok": true,
-      "count": 81,
-      "hentet": "2026-12-30"
+      "count": 83,
+      "hentet": "2026-12-31"
     },
     "v": {
       "ok": true,
       "count": 22,
-      "hentet": "2026-12-30"
+      "hentet": "2026-12-31"
     },
     "m": {
       "ok": true,
-      "count": 32,
-      "hentet": "2026-12-30"
+      "count": 31,
+      "hentet": "2026-12-31"
     },
     "f": {
       "ok": false,
@@ -33,15 +33,6 @@
     }
   },
   "events": [
-    {
-      "date": "2026-12-30",
-      "artist": "Nøddeknækkeren",
-      "venue": "m",
-      "status": "Udsolgt",
-      "note": "",
-      "url": "https://www.musikhuset.dk/kalender/noddeknaekkeren",
-      "image": "https://www.datocms-assets.com/98810/1740559584-feature_26195.png?auto=format&fit=max&w=1200"
-    },
     {
       "date": "2027-01-06",
       "artist": "DR Big Bands nytårskoncert",
@@ -1311,6 +1302,24 @@
       "note": "",
       "url": "https://train.dk/kalender/kellermensch-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/3fa6ca47e44ecbfd90350c43bdee656a29408fb4-3963x4000.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-30",
+      "artist": "Albert Heath",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/albert-heath-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/876337930a171894223a6f6846bf0166f566e88f-1800x1204.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-04-30",
+      "artist": "Illdisposed",
+      "venue": "t",
+      "status": "",
+      "note": "",
+      "url": "https://train.dk/kalender/illdisposed-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/8da6b81f3ddf8ba2167dce93f3f97e03631bbeaf-4000x2667.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     }
   ]
 }

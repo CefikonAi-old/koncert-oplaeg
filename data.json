@@ -1,8 +1,8 @@
 {
-  "opdateret": "2026-12-31 12:39",
+  "opdateret": "2027-01-01 13:07",
   "vindue": [
-    "2026-12-31",
-    "2027-04-30"
+    "2027-01-01",
+    "2027-05-01"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -14,17 +14,17 @@
     "t": {
       "ok": true,
       "count": 83,
-      "hentet": "2026-12-31"
+      "hentet": "2027-01-01"
     },
     "v": {
       "ok": true,
-      "count": 22,
-      "hentet": "2026-12-31"
+      "count": 23,
+      "hentet": "2027-01-01"
     },
     "m": {
       "ok": true,
       "count": 31,
-      "hentet": "2026-12-31"
+      "hentet": "2027-01-01"
     },
     "f": {
       "ok": false,
@@ -789,8 +789,7 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/the-hello-darlins-2027",
-      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/3081db2ba331611bd0afdea6f66587ffc3b22b0a-4000x2828.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+      "url": "https://train.dk/kalender/the-hello-darlins-2027"
     },
     {
       "date": "2027-02-25",
@@ -1320,6 +1319,15 @@
       "note": "",
       "url": "https://train.dk/kalender/illdisposed-2027",
       "image": "https://cdn.sanity.io/images/zr3nrpl4/production/8da6b81f3ddf8ba2167dce93f3f97e03631bbeaf-4000x2667.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
+    },
+    {
+      "date": "2027-05-01",
+      "artist": "MARWAN – “P.E.R.K.E.R. – 20 års jubilæumskoncert”",
+      "venue": "v",
+      "status": "",
+      "note": "",
+      "url": "https://voxhall.dk/koncerter/marwan-p-e-r-k-e-r-20-aars-jubilaeumskoncert/",
+      "image": "https://voxhall.dk/wp-content/uploads/2026/08/Marwan-2-1475x1920.jpg"
     }
   ]
 }

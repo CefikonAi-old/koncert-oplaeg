@@ -1,8 +1,8 @@
 {
-  "opdateret": "2027-01-01 13:07",
+  "opdateret": "2027-01-02 11:43",
   "vindue": [
-    "2027-01-01",
-    "2027-05-01"
+    "2027-01-02",
+    "2027-05-02"
   ],
   "kilder": {
     "t": "https://train.dk/kalender",
@@ -14,17 +14,17 @@
     "t": {
       "ok": true,
       "count": 83,
-      "hentet": "2027-01-01"
+      "hentet": "2027-01-02"
     },
     "v": {
       "ok": true,
       "count": 23,
-      "hentet": "2027-01-01"
+      "hentet": "2027-01-02"
     },
     "m": {
       "ok": true,
       "count": 31,
-      "hentet": "2027-01-01"
+      "hentet": "2027-01-02"
     },
     "f": {
       "ok": false,
@@ -789,7 +789,8 @@
       "venue": "t",
       "status": "",
       "note": "",
-      "url": "https://train.dk/kalender/the-hello-darlins-2027"
+      "url": "https://train.dk/kalender/the-hello-darlins-2027",
+      "image": "https://cdn.sanity.io/images/zr3nrpl4/production/3081db2ba331611bd0afdea6f66587ffc3b22b0a-4000x2828.jpg?w=1200&h=630&fm=jpg&q=80&fit=crop&crop=focalpoint"
     },
     {
       "date": "2027-02-25",
